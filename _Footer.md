@@ -1,0 +1,1 @@
+FastAsyncWorldEdit by Jesse Boyd (Empire92) and contributors, legacy 1.8 work by RefineDevelopment · Maintained by BlockStorm · [GNU GPL v3.0](https://github.com/BlockStormHU/mc-fastasyncworldedit-legacy-fork/blob/master/LICENSE) · [BlockStormHU/mc-fastasyncworldedit-legacy-fork](https://github.com/BlockStormHU/mc-fastasyncworldedit-legacy-fork)
