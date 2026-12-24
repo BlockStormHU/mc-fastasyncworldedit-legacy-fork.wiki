@@ -12,10 +12,11 @@ Minecraft versions. For those, use the current
 
 ## What this fork changes
 
-**No code changes.** The plugin code is the same as upstream at commit
-[`d4fd5a1`](https://github.com/RefineDevelopment/FastAsyncWorldEdit-Legacy/commit/d4fd5a1fec09e8a74e82f9193ec56346d6cb9a72).
-The only extra commit pins the GitHub Actions workflow to commit SHAs and adds a Dependabot config. BlockStorm keeps
-the fork so it can build and publish its own release jars.
+This fork modifies the original project (first on 2026-11-15, last on 2026-12-23):
+
+- **Removed code:** the unused schematic sync and statistics network code (`SchemSync`, `Metrics`).
+- **Bug fix:** `//fixlighting` relights every chunk on Carbon.
+- **Build:** releases are started by hand, pull requests are built, actions are pinned and updated by Dependabot.
 
 The changes upstream made to the older legacy FAWE (Paper 1.8.8 build, Gradle Kotlin DSL, the Carbon lighting hook,
 TileEntity and height map fixes) are listed in the [Original README](Original-README).

@@ -25,20 +25,13 @@ On startup FAWE removes these plugins from the plugin list so they never load:
 
 ## Download
 
-BlockStorm's builds are published as GitHub releases. At the time of writing, the latest build is
-[**FastAsyncWorldEdit build 1.1 (e6d9435)**](https://github.com/BlockStormHU/mc-fastasyncworldedit-legacy-fork/releases/tag/build-1.1-e6d9435):
-
-| File | |
-|---|---|
-| `FastAsyncWorldEdit-bukkit-26.11.15-e6d9435-1334-24.1.2.jar` | The plugin |
-| `FastAsyncWorldEdit-bukkit-26.11.15-e6d9435-1334-24.1.2.jar.MD5` | MD5 checksum of the jar |
-
-Every push to `master` builds a new release, so check the
-[releases page](https://github.com/BlockStormHU/mc-fastasyncworldedit-legacy-fork/releases) for anything newer.
+BlockStorm's builds are published as GitHub releases. The latest build is on the
+[latest release](https://github.com/BlockStormHU/mc-fastasyncworldedit-legacy-fork/releases/latest) page: the plugin jar
+and its `.MD5` checksum. A release is started by hand.
 
 Upstream publishes its own builds on the
 [RefineDevelopment releases page](https://github.com/RefineDevelopment/FastAsyncWorldEdit-Legacy/releases). Those are
-upstream's files, not BlockStorm's, and come from the same code.
+upstream's files, not BlockStorm's, and do not include this fork's changes.
 
 ## Installing
 
